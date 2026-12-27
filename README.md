@@ -66,6 +66,11 @@ pip install pandas numpy matplotlib seaborn scikit-learn jupyter
 jupyter notebook Anomaly_Detection_Tripadvisor.ipynb
 ```
 
+## Contributors
+
+- **Rupam Maity** — project author & maintainer
+- **Claude Code** (Anthropic) — AI-assisted development, documentation & analysis
+
 ## Notes
 
 - Isolation Forest detects global outliers; DBSCAN flags low-density noise.
