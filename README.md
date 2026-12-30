@@ -38,7 +38,7 @@ represents one user's average rating (on a 1–5 scale) across four attraction c
 2. **Preprocessing** — StandardScaler normalization to put all features on the same scale.
 3. **Isolation Forest** — contamination=0.05 → 49 anomalies detected.
 4. **DBSCAN** — eps=1.5, min_samples=5 → 16 noise points grouped into 3 clusters.
-5. **Comparison & visualization** via PCA (2D projection).
+5. **Comparison & visualization** via PCA (2D projection) .
 
 ## Results
 
